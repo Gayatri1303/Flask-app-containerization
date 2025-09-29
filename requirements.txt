@@ -1,0 +1,6 @@
+dotenv
+os
+boto3
+psycopg2
+flask
+datetime
